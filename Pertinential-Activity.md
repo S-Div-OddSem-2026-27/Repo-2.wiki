@@ -24,22 +24,38 @@ The reviewed builds converge on a common architecture: LDR sensor(s) → microco
 DIY PROJECT REFERENCES
 
 At least 15 project pages related to light-following/light-seeking robots and their core components were reviewed. They are listed here and cited in full in the Reference section:
-•	Instructables: Arduino Light Following Robot With LDR
-•	Instructables: Light Following Robot Using Arduino (3-LDR version)
-•	CircuitDigest: Simple Light Following Robot using Arduino UNO
-•	Instructables: Basic Arduino Robot, Light Seeker! (Photovore)
-•	Make It @ Your Library: Basic Arduino Robot, Light Seeker!
-•	Hackster.io: Arduino Light Tracking Robot with LDR
-•	Hackaday.io: Arduino Light Tracking Robot with LDR
-•	ShillehTek: Arduino Nano + KY-018, Build a Light-Following Robot
-•	QuartzComponents: Arduino Based Light Following Robot with LDR Sensor
-•	components101: L298N Motor Driver Module (component reference)
-•	Handson Technology: L298N Dual H-Bridge Datasheet
-•	Wikipedia: BEAM robotics (phototropes / photovores)
-•	Hackster.io (Jeremy Cook): Miniature Light Tracking BEAM Robot
-•	Instructables (Jack Spiggle): Light-Tracking BEAM Robot Head
-•	Digi-Key Maker.io: What are BEAM Bots?
-•	jpralves.net: Tiny Solar-Powered Light-Seeking BEAM Bot (mini photopopper)
+
+•Instructables: Arduino Light Following Robot With LDR
+
+•Instructables: Light Following Robot Using Arduino (3-LDR version)
+
+•CircuitDigest: Simple Light Following Robot using Arduino UNO
+
+•Instructables: Basic Arduino Robot, Light Seeker! (Photovore)
+
+•Make It @ Your Library: Basic Arduino Robot, Light Seeker!
+
+•Hackster.io: Arduino Light Tracking Robot with LDR
+
+•Hackaday.io: Arduino Light Tracking Robot with LDR
+
+•ShillehTek: Arduino Nano + KY-018, Build a Light-Following Robot
+
+•QuartzComponents: Arduino Based Light Following Robot with LDR Sensor
+
+•components101: L298N Motor Driver Module (component reference)
+
+•Handson Technology: L298N Dual H-Bridge Datasheet
+
+•Wikipedia: BEAM robotics (phototropes / photovores)
+
+•Hackster.io (Jeremy Cook): Miniature Light Tracking BEAM Robot
+
+•Instructables (Jack Spiggle): Light-Tracking BEAM Robot Head
+
+•Digi-Key Maker.io: What are BEAM Bots?
+
+•jpralves.net: Tiny Solar-Powered Light-Seeking BEAM Bot (mini photopopper)
 
 
 COMPONENTS AND SUB COMPONENTS NEEDED
