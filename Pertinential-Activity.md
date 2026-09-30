@@ -1,4 +1,5 @@
- INTRODUCTION
+
+INTRODUCTION
 
 A light chaser bot is a small autonomous robot that senses where light is coming from and steers
 toward it. The classic version uses two or three light-dependent resistors (LDRs) mounted on the left,
