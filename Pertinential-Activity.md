@@ -232,3 +232,4 @@ proportional steering, noise filtering and clear results is a solid contribution
 reproduce and extend.
 
 
+[1]. Arduino Light Following Robot With LDR. Instructables. Retrieved from https://www.instructables.com/Arduino-Light-Following-Robot-With-LDR/
