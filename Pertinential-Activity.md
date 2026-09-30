@@ -61,7 +61,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 SL NO | Electronics | Mechanical | Working Mechanism Identified | Links
 -- | -- | -- | -- | --
-1 | Arduino UNO | — | Reads sensor values, processes the light-direction   decision and sends motor-control signals. | Arduino UNO Documentation
+1 | Arduino UNO | — | Reads sensor values, processes the light-direction   decision and sends motor-control signals. | 
 2 | LDR Sensors ×2 | — | Detects light intensity on the left and right sides   for comparison. |
 3 | L298N Motor Driver | — | Dual-bridge motor driver controls DC motor   direction; speed can be controlled through driver inputs/PWM. 
 4 | Battery ~7.4 V | — | Provides power for the robot system. |
@@ -107,11 +107,13 @@ n1,600
 
 TABLE OF REFERENCE LINKS
 
-# Title Publisher / type Link
+
 1 Simple Light Following Robot using
 Arduino UNO
+
 Circuit Digest
 Tutorial
+
 https://circuitdigest.com/microcontroller-pr
 ojects/light-following-robot
 2 Light-Following-Robot-Using-Arduino-an
