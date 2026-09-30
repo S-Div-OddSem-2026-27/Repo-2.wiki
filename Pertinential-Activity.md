@@ -66,8 +66,8 @@ SL NO | Electronics | Mechanical | Working Mechanism Identified | Links
 3 | L298N Motor Driver | — | Dual-bridge motor driver controls DC motor   direction; speed can be controlled through driver inputs/PWM. | L298N Component Reference
 4 | Battery ~7.4 V | — | Provides power for the robot system. | Project specification
 5 | Wires, switch & connectors | — | Provides electrical interconnection and power   switching. | Project specification
-6 | — | DC geared motors ×2 | Converts electrical energy into rotary motion to   drive the robot. | CircuitDigest — Light Following   Robot
-7 | — | Chassis & wheels | Provides the physical structure and ground contact   for movement on a smooth, flat surface. | Project specification
+6 |DC geared motors ×2 | Converts electrical energy into rotary motion to   drive the robot. | CircuitDigest — Light Following   Robot
+7 |Chassis & wheels | Provides the physical structure and ground contact   for movement on a smooth, flat surface. | Project specification
 8 | Resistors / LDR interface | — | An LDR can be used in a sensor   circuit/voltage-divider arrangement so the controller can obtain a   light-dependent electrical signal. | NPTEL — Light Sensors
 
 
