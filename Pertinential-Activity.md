@@ -109,21 +109,37 @@ n1,600
 
 
 [1]. Arduino Light Following Robot With LDR. Instructables. Retrieved from https://www.instructables.com/Arduino-Light-Following-Robot-With-LDR/
+
 [2]. Light Following Robot Using Arduino. Instructables. Retrieved from https://www.instructables.com/Light-Following-Robot-Using-Arduino/
+
 [3]. Simple Light Following Robot using Arduino UNO. CircuitDigest. Retrieved from https://circuitdigest.com/microcontroller-projects/light-following-robot
+
 [4]. Basic Arduino Robot, Light Seeker!. Instructables. Retrieved from https://www.instructables.com/First-Arduino-Robot-Light-Seeker/
+
 [5]. Basic Arduino Robot, Light Seeker!. Make It @ Your Library. Retrieved from https://makeitatyourlibrary.org/technology/basic-arduino-robot-light-seeker
+
 [6]. Arduino Light Tracking Robot with LDR. Hackster.io. Retrieved from https://www.hackster.io/marketingmanagerofdattabanur/arduino-light-tracking-robot-with-ldr-d19ed7
+
 [7]. Arduino Light Tracking Robot with LDR. Hackaday.io. Retrieved from https://hackaday.io/project/179335-arduino-light-tracking-robot-with-ldr
+
 [8]. Arduino Nano KY-018: Build a Light-Following Robot. ShillehTek. Retrieved from https://shillehtek.com/blogs/news/arduino-nano-ky-018-light-following-robot
+
 [9]. Arduino Based Light Following Robot with LDR Sensor. QuartzComponents. Retrieved from https://quartzcomponents.com/blogs/electronics-projects/light-chasing-robot
+
 [10]. L298N Motor Driver Module (component reference). components101. Retrieved from https://components101.com/modules/l293n-motor-driver-module
+
 [11]. L298N Dual H-Bridge Motor Driver – Datasheet/User Guide. Handson Technology. Retrieved from https://ece4873y202008.ece.gatech.edu/sd20f27/L298N-Datasheet.pdf
+
 [12]. BEAM robotics. Wikipedia. Retrieved from https://en.wikipedia.org/wiki/BEAM_robotics
+
 [13]. Miniature Light Tracking BEAM Robot. Hackster.io (news). Retrieved from https://www.hackster.io/news/miniature-light-tracking-beam-robot-6020b229a453
+
 [14]. Light-Tracking BEAM Robot Head. Instructables. Retrieved from https://www.instructables.com/Light-Tracking-BEAM-Robot-Head/
+
 [15]. What are BEAM Bots?. Digi-Key Maker.io. Retrieved from https://www.digikey.com/en/maker/blogs/2019/what-are-beam-bots
+
 [16]. Tiny Solar-Powered Light-Seeking BEAM Bot (mini photopopper). jpralves.net. Retrieved from https://jpralves.net/post/2021/09/30/tiny-solar-powered-light-seeking-beam-bot-mini-photopopper.html
+
 [17]. LDR Light Sensor Module (LM393) – vendor/specification listings. Probots / Robu / Zbotic. Retrieved from https://probots.co.in/ldr-sensor-module.html
 
 
