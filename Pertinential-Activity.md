@@ -62,14 +62,13 @@ xmlns="http://www.w3.org/TR/REC-html40">
 SL NO | Electronics | Mechanical | Working Mechanism Identified | Links
 -- | -- | -- | -- | --
 1 | Arduino UNO | — | Reads sensor values, processes the light-direction   decision and sends motor-control signals. | Arduino UNO Documentation
-2 | LDR Sensors ×2 | — | Detects light intensity on the left and right sides   for comparison. | IIT Madras — LDR Lecture
-3 | L298N Motor Driver | — | Dual-bridge motor driver controls DC motor   direction; speed can be controlled through driver inputs/PWM. | L298N Component Reference
-4 | Battery ~7.4 V | — | Provides power for the robot system. | Project specification
-5 | Wires, switch & connectors | — | Provides electrical interconnection and power   switching. | Project specification
-6 |DC geared motors ×2 | Converts electrical energy into rotary motion to   drive the robot. | CircuitDigest — Light Following   Robot
-7 |Chassis & wheels | Provides the physical structure and ground contact   for movement on a smooth, flat surface. | Project specification
-8 | Resistors / LDR interface | — | An LDR can be used in a sensor   circuit/voltage-divider arrangement so the controller can obtain a   light-dependent electrical signal. | NPTEL — Light Sensors
-
+2 | LDR Sensors ×2 | — | Detects light intensity on the left and right sides   for comparison. |
+3 | L298N Motor Driver | — | Dual-bridge motor driver controls DC motor   direction; speed can be controlled through driver inputs/PWM. 
+4 | Battery ~7.4 V | — | Provides power for the robot system. |
+5 | Wires, switch & connectors | — | Provides electrical interconnection and power   switching. |
+6 |DC geared motors ×2 | Converts electrical energy into rotary motion to   drive the robot. | 
+7 |Chassis & wheels | Provides the physical structure and ground contact   for movement on a smooth, flat surface. | 
+8 | Resistors / LDR interface | — | An LDR can be used in a sensor   circuit/voltage-divider arrangement so the controller can obtain a   light-dependent electrical signal. |
 
 
 </div>
@@ -78,15 +77,7 @@ SL NO | Electronics | Mechanical | Working Mechanism Identified | Links
 </body>
 
 </html>
-SL NO	Electronics	Mechanical	Working Mechanism Identified 	Links
-1Arduino UNO	—	Reads sensor values, processes the light-direction decision and sends motor-control signals.	[Arduino UNO Documentation](https://docs.arduino.cc/hardware/uno-rev3/)
-2LDR Sensors ×2	—	Detects light intensity on the left and right sides for comparison.	[IIT Madras — LDR Lecture](https://www.youtube.com/watch?v=Qq4NgF8if4I)
-3L298N Motor Driver	—	Dual-bridge motor driver controls DC motor direction; speed can be controlled through driver inputs/PWM.	[L298N Component Reference](https://www.electronicscomp.com/l298n-ic)
-4Battery ~7.4 V	—	Provides power for the robot system.	Project specification
-5Wires, switch & connectors	—	Provides electrical interconnection and power switching.	Project specification
-6	—	DC geared motors ×2	Converts electrical energy into rotary motion to drive the robot.	[CircuitDigest — Light Following Robot](https://circuitdigest.com/microcontroller-projects/light-following-robot)
-7	—	Chassis & wheels	Provides the physical structure and ground contact for movement on a smooth, flat surface.	Project specification
-8	Resistors / LDR interface	—	An LDR can be used in a sensor circuit/voltage-divider arrangement so the controller can obtain a light-dependent electrical signal.	[NPTEL — Light Sensors](https://nptel.ac.in/courses/108/105/108105184/)
+
 
 DIRECT SOLUTIONS AVAILABLE
 
@@ -99,5 +90,143 @@ These differ mainly in whether steering is computed in software (microcontroller
 COST ESTIMATION FOR THE EXISTING SOLUTIONS
 
 Approximate per-unit prices for the core electronic components, drawn from vendor listings found during this search, are summarised below. These are indicative only – actual prices vary by region, supplier, and currency, and should be re-verified against local/online market observations (Section 7) before being used in a final budget.
+
+Component Estimated Cost
+Arduino Uno n500
+2 DC geared motors n300
+Motor driver n100
+2 LDR sensors n50
+Chassis and wheels n250
+Battery
+Wires, switch and connectors
+TOTAL
+n300
+n100
+Value
+n1,600
+
+TABLE OF REFERENCE LINKS
+
+# Title Publisher / type Link
+1 Simple Light Following Robot using
+Arduino UNO
+Circuit Digest
+Tutorial
+https://circuitdigest.com/microcontroller-pr
+ojects/light-following-robot
+2 Light-Following-Robot-Using-Arduino-an
+d-LDR
+GitHub
+(Circuit-Digest)
+Code repository
+https://github.com/Circuit-Digest/Light-Foll
+owing-Robot-Using-Arduino-and-LDR
+3 Arduino Light Following Robot With LDR Instructables
+Tutorial
+https://www.instructables.com/Arduino-Lig
+ht-Following-Robot-With-LDR/
+4 Light Following Robot Using Arduino (3
+LDR)
+Instructables
+Tutorial
+https://www.instructables.com/Light-Follo
+wing-Robot-Using-Arduino/
+5 Arduino Light Tracking Robot with LDR Hackster.io
+Project
+https://www.hackster.io/marketingmanage
+rofdattabanur/arduino-light-tracking-robot
+with-ldr-d19ed7
+6 Arduino Light Tracking Robot with LDR Hackaday.io
+Project
+https://hackaday.io/project/179335-arduin
+o-light-tracking-robot-with-ldr
+7 I Built a Light Following Robot in One
+Day
+Robocraze
+Blog / tutorial
+https://robocraze.com/blogs/post/i-built-a-l
+ight-following-robot-in-one-day
+8 Light Following Arduino Robot using
+Photoresistors
+Learn Robotics
+Tutorial
+https://www.learnrobotics.org/blog/light-fol
+lowing-arduino-robot-using-photoresistors/
+9 Braitenberg vehicle Wikipedia
+Encyclopedia
+https://en.wikipedia.org/wiki/Braitenberg_v
+ehicle
+10 Braitenberg Vehicles as Computational
+Tools for Research in Neuroscience
+PubMed Central
+(PMC7525016)
+Journal article
+https://www.ncbi.nlm.nih.gov/pmc/articles/
+PMC7525016/
+11 Temporal changes in stimulus
+perception improve bio-inspired source
+seeking
+arXiv 1903.10279
+Preprint
+https://arxiv.org/pdf/1903.10279
+12 A model and formal analysis of
+Braitenberg vehicles 2 and 3
+ResearchGate
+Paper
+https://www.researchgate.net/publication/
+241632790_A_model_and_formal_analysis
+_of_Braitenberg_vehicles_2_and_3
+13 BEAM robotics Wikipedia
+Encyclopedia
+https://en.wikipedia.org/wiki/BEAM_robotic
+s
+14 Photopopper Photovore V5.0 Trossen Robotics
+Product kit
+https://www.trossenrobotics.com/solarboti
+cs-photopopper-kit.aspx
+15 Tiny, Solar Powered, Light Seeking
+BEAM Bot (Mini Photopopper)
+jpralves.net
+Project
+https://jpralves.net/post/2021/09/30/tiny-s
+olar-powered-light-seeking-beam-bot-mini
+photopopper.html
+16 Living Robots: Revisiting BEAM Hackaday
+Article
+https://hackaday.com/2021/05/29/living-ro
+bots-revisiting-beam/
+17 Dual-Axis Solar Tracker with Arduino
+and LDR Sensors
+Hackster.io
+Project
+https://www.hackster.io/ElectroScopeArchi
+ve/dual-axis-solar-tracker-with-arduino-an
+d-ldr-sensors-ee227a
+18 Build a Dual Axis Solar Tracker Using
+Arduino
+Instructables
+Tutorial
+https://www.instructables.com/Build-a-Dua
+l-Axis-Solar-Tracker-Using-Arduino/
+19 DIY Arduino Dual Axis Solar Tracker
+System
+Circuit Digest
+Tutorial
+https://circuitdigest.com/microcontroller-pr
+ojects/dual-axis-solar-tracker-system-usin
+g-arduino
+20 Dual-Axis-Solar-Tracker-Arduino GitHub (abelzk)
+Code repository
+https://github.com/abelzk/Dual-Axis-Solar
+Tracker-Arduino
+
+
+CONCLUSION
+
+A light chaser bot is a compact project that teaches sensing, signal conditioning, feedback control
+and motor driving. Existing solutions range from three-part Arduino builds to analogue BEAM robots
+and camera-guided trackers. A well-documented, calibrated and tested implementation with
+proportional steering, noise filtering and clear results is a solid contribution and easy for others to
+reproduce and extend.
 
 
