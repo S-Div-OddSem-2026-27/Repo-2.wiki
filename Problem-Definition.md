@@ -125,16 +125,69 @@ The general operation is:
                   ↓
             Bot Movement
 
-6. Decision Logic
+## 6. Decision Logic
 
 The movement of the bot can be understood using the following simple conditions:
 
+| LDR Condition | Bot Response |
+|---|---|
+| Left LDR > Right LDR | Turn towards the left |
+| Right LDR > Left LDR | Turn towards the right |
+| Left LDR ≈ Right LDR | Move approximately straight |
+| Both LDR readings are very low | Stop / remain idle |
 
+The bot continuously compares the sensor readings so that it can adjust its direction when the position of the light source changes.
 
-LDR Condition | Bot Response
--- | --
-Left LDR > Right LDR | Turn towards the left
-Right LDR > Left LDR | Turn towards the right
-Left LDR ≈ Right LDR | Move approximately straight
-Both LDR readings are very low
+This provides the basic decision-making mechanism required for autonomous movement.
+
+---
+
+## 7. Major Components and Their Role
+
+| Component | Purpose in the Project |
+|---|---|
+| **Arduino Uno** | Reads the LDR values and controls the movement logic. |
+| **2 × LDR** | Detect and compare light intensity from two directions. |
+| **Motor Driver** | Controls the motors and provides the required current. |
+| **2 × DC Geared Motors** | Provide movement to the bot. |
+| **Battery** | Provides power to the electronic and motor system. |
+| **Wheels** | Allow the bot to move and change direction. |
+| **Support Wheel** | Provides balance and support to the chassis. |
+| **Chassis** | Holds the motors, sensors, battery and electronic components. |
+| **Connecting Wires** | Provide electrical connections between components. |
+
+---
+
+## 8. Input – Processing – Output
+
+The system can be divided into three basic stages.
+
+### Input
+
+The **LDR sensors** detect the intensity of light from the surrounding environment.
+
+### Processing
+
+The **Arduino Uno** receives the sensor readings, compares them and decides the required movement.
+
+### Output
+
+The **motor driver and DC geared motors** execute the movement decided by the Arduino.
+
+### System Flow
+
+```text
+INPUT
+LDR Sensors
+     ↓
+PROCESSING
+Arduino Uno
+     ↓
+CONTROL
+Motor Driver
+     ↓
+OUTPUT
+DC Geared Motors
+     ↓
+Bot Movement
 
