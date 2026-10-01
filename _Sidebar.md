@@ -1,7 +1,6 @@
-   [[Home]]
-   [[Team Information]]
-   [[00 ED Worksheet]]
-   [[Pertinential Activity]]
-   [[Problem Definition]]
-  
+     * [[Home]]
+   * [[Team Information]]
+   * [[Problem Definition]]
+   * [[Pertinential Activity]]
+   * [[00 ED Worksheet]]
   
