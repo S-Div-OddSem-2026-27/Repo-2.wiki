@@ -105,89 +105,152 @@ The general operation is:
 7. If the light level is too low, the bot can stop or remain idle.
 8. The readings are checked continuously while the bot is operating.
 
-### Simple System Flow
-
-```text
-             LIGHT SOURCE
-                  ↓
-          ┌───────────────┐
-          │   LDR 1  LDR 2│
-          │   Left   Right │
-          └───────┬───────┘
-                  ↓
-          Compare LDR Readings
-                  ↓
-            Arduino Uno
-                  ↓
-           Motor Driver
-                  ↓
-          DC Geared Motors
-                  ↓
-            Bot Movement
-
 ## 6. Decision Logic
 
-The movement of the bot can be understood using the following simple conditions:
+The movement of the bot is decided by comparing the readings received from the two LDR sensors. The Arduino continuously checks the difference between the left and right LDR values and gives the required command to the motor driver.
 
 | LDR Condition | Bot Response |
 |---|---|
-| Left LDR > Right LDR | Turn towards the left |
-| Right LDR > Left LDR | Turn towards the right |
-| Left LDR ≈ Right LDR | Move approximately straight |
-| Both LDR readings are very low | Stop / remain idle |
+| Left LDR receives more light than Right LDR | Bot turns towards the left |
+| Right LDR receives more light than Left LDR | Bot turns towards the right |
+| Both LDRs receive approximately equal light | Bot moves approximately straight |
+| Both LDR readings are very low | Bot stops or remains idle |
 
-The bot continuously compares the sensor readings so that it can adjust its direction when the position of the light source changes.
+The sensor readings are continuously monitored so that the bot can adjust its direction when the position of the light source changes.
 
-This provides the basic decision-making mechanism required for autonomous movement.
+This decision logic forms the basic control mechanism of the autonomous Light Chaser Bot.
 
 ---
 
 ## 7. Major Components and Their Role
 
+The Light Chaser Bot consists of electronic, mechanical and power components. Each component has a specific role in sensing, processing or movement.
+
 | Component | Purpose in the Project |
 |---|---|
-| **Arduino Uno** | Reads the LDR values and controls the movement logic. |
-| **2 × LDR** | Detect and compare light intensity from two directions. |
-| **Motor Driver** | Controls the motors and provides the required current. |
-| **2 × DC Geared Motors** | Provide movement to the bot. |
-| **Battery** | Provides power to the electronic and motor system. |
-| **Wheels** | Allow the bot to move and change direction. |
-| **Support Wheel** | Provides balance and support to the chassis. |
-| **Chassis** | Holds the motors, sensors, battery and electronic components. |
-| **Connecting Wires** | Provide electrical connections between components. |
+| **Arduino Uno** | Reads the LDR values, compares the readings and controls the movement of the bot. |
+| **2 × LDR** | Detect and compare the intensity of light from the left and right sides. |
+| **Motor Driver** | Controls the DC motors and provides the required current for their operation. |
+| **2 × DC Geared Motors** | Provide the required movement and turning of the bot. |
+| **Battery** | Supplies electrical power to the Arduino, motor driver and motors. |
+| **Wheels** | Allow the bot to move and change its direction. |
+| **Support Wheel** | Provides additional balance and support to the bot. |
+| **Chassis** | Holds and supports the motors, sensors, battery and other components. |
+| **Connecting Wires** | Provide electrical connections between the different components. |
+
+### Component Interaction
+
+The components work together in the following sequence:
+
+**LDR Sensors → Arduino Uno → Motor Driver → DC Geared Motors → Bot Movement**
 
 ---
 
 ## 8. Input – Processing – Output
 
-The system can be divided into three basic stages.
+The working of the Light Chaser Bot can be divided into three main stages: **Input, Processing and Output**.
 
 ### Input
 
-The **LDR sensors** detect the intensity of light from the surrounding environment.
+The two LDR sensors act as the input of the system. They detect the amount of light falling on them from the surrounding environment.
 
 ### Processing
 
-The **Arduino Uno** receives the sensor readings, compares them and decides the required movement.
+The Arduino Uno receives the LDR readings and compares the light intensity detected by the left and right sensors. Based on the difference between the readings, it decides whether the bot should move straight, turn left, turn right or stop.
 
 ### Output
 
-The **motor driver and DC geared motors** execute the movement decided by the Arduino.
+The Arduino sends control signals to the motor driver. The motor driver then controls the DC geared motors according to the required movement.
 
 ### System Flow
 
-```text
-INPUT
-LDR Sensors
-     ↓
-PROCESSING
-Arduino Uno
-     ↓
-CONTROL
-Motor Driver
-     ↓
-OUTPUT
-DC Geared Motors
-     ↓
-Bot Movement
+| Stage | Component | Function |
+|---|---|---|
+| **Input** | LDR Sensors | Detect light intensity |
+| **Processing** | Arduino Uno | Compare readings and make a movement decision |
+| **Control** | Motor Driver | Control the motors according to Arduino signals |
+| **Output** | DC Geared Motors | Produce the required movement |
 
+### Overall System Flow
+
+**Light Source → LDR Sensors → Light Intensity Comparison → Arduino Uno → Motor Driver → DC Geared Motors → Bot Movement**
+
+---
+
+## 9. Question–Answer and Requirement Check
+
+The following questions are used to check the important requirements of the Light Chaser Bot. Each question is classified as a **Function, Constraint or Objective** depending on what it represents.
+
+| No. | Question | Answer | Function | Constraint | Objective |
+|---:|---|---|:---:|:---:|:---:|
+| 1 | What is the main aim of the Light Chaser Bot? | To move towards a light source. | No | No | Yes |
+| 2 | Which sensor is used to detect light? | LDR (Light Dependent Resistor). | Yes | No | No |
+| 3 | How many LDRs can be used in a simple bot? | Two LDRs can be used. | Yes | No | No |
+| 4 | What does the bot detect? | The intensity and direction of light. | Yes | No | No |
+| 5 | Should the bot be easy to assemble? | Yes, it should have a simple and practical design. | No | Yes | No |
+| 6 | Why should the bot be small in size? | To keep it compact and easy to handle. | No | Yes | No |
+| 7 | What provides power to the bot? | A battery. | No | Yes | No |
+| 8 | What is the role of Arduino? | It processes the LDR readings and controls the motors. | Yes | No | No |
+| 9 | What type of surface should the bot preferably operate on? | A smooth and relatively flat surface. | No | Yes | No |
+| 10 | What is the main purpose of the control system? | To guide the bot towards the light source. | Yes | No | Yes |
+| 11 | What type of motors are used? | DC geared motors. | Yes | No | No |
+| 12 | What controls the motors? | A motor driver controlled by Arduino. | Yes | No | No |
+| 13 | What should be the approximate bot size? | Around 20 × 15 × 10 cm. | No | Yes | No |
+| 14 | What should be the maximum weight? | Preferably less than 1 kg. | No | Yes | No |
+| 15 | What should be the approximate bot speed? | Around 0.1–0.2 m/s. | No | Yes | No |
+| 16 | What battery voltage can be used? | Approximately 7.4 V. | No | Yes | No |
+| 17 | What type of surface should the bot operate on? | Smooth and flat surface. | No | Yes | No |
+| 18 | What is the approximate light detection distance? | Around 1–3 m, depending on the light source. | Yes | Yes | No |
+| 19 | What should the bot do in low or no light? | Stop or remain idle. | Yes | No | No |
+| 20 | What happens when one LDR receives more light? | The bot turns towards the brighter side. | Yes | No | Yes |
+| 21 | What is the purpose of using two LDRs? | To compare light intensity from both sides. | Yes | No | No |
+| 22 | What happens when both LDRs receive approximately equal light? | The bot moves approximately straight. | Yes | No | Yes |
+| 23 | How does the bot decide which direction to turn? | It compares the readings of the two LDRs. | Yes | No | No |
+| 24 | What is the working principle of an LDR? | Its resistance changes according to the amount of light falling on it. | Yes | No | No |
+| 25 | What type of controller can be used? | Arduino Uno. | Yes | No | No |
+| 26 | Why is a motor driver required? | To control the motors and provide the required current. | Yes | Yes | No |
+| 27 | How many wheels can the bot have? | Two driven wheels and one support wheel. | No | Yes | No |
+| 28 | What is used to support the bot? | A lightweight chassis. | No | Yes | No |
+| 29 | What material can be used for the chassis? | Acrylic sheet or lightweight plastic. | No | Yes | No |
+| 30 | What is the approximate chassis size? | About 20 × 15 cm. | No | Yes | No |
+
+---
+
+## 10. Expected Outcome and Final Requirement
+
+### Expected Outcome
+
+At the end of the project, the Light Chaser Bot is expected to demonstrate the following:
+
+- Detect a nearby light source using two LDR sensors.
+- Detect changes in light intensity from different directions.
+- Compare the readings received from the two LDRs.
+- Identify the side receiving more light.
+- Turn towards the brighter side.
+- Move approximately straight when both LDRs receive similar light.
+- Stop or remain idle when the detected light level is very low.
+- Continuously adjust its movement according to changes in the light source.
+
+The project demonstrates how **sensors, a microcontroller and motors** can be combined to create a simple autonomous robotic system.
+
+### Function–Constraint–Objective Summary
+
+| Category | Main Requirements |
+|---|---|
+| **Functions** | Detect light, compare LDR readings, identify the brighter direction, turn towards the light, move forward and control the motors. |
+| **Constraints** | Size, weight, battery voltage, operating surface, motor requirements, stability, component availability and ease of assembly. |
+| **Objective** | To build a compact autonomous robot that detects the direction of a light source and moves towards it. |
+
+### Final Requirement Statement
+
+The Light Chaser Bot should be a **compact, lightweight and autonomous system** capable of sensing light using two LDRs and responding to the difference in light intensity.
+
+The system should use the sensor readings to decide the direction of movement and control the DC geared motors through the motor driver.
+
+The final prototype should be simple to assemble, stable during movement and capable of demonstrating the basic working concept of an autonomous light-following robot.
+
+### Overall Project Requirement
+
+**Sense → Compare → Decide → Move**
+
+The complete system should follow this basic cycle continuously so that the bot can respond to the position of the light source.
