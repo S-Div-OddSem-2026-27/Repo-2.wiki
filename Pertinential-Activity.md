@@ -5,57 +5,12 @@ A light chaser bot is a small autonomous robot that senses where light is coming
 toward it. The classic version uses two or three light-dependent resistors (LDRs) mounted on the left,
 right and (optionally) front of a two-wheeled chassis. A microcontroller compares the sensor
 readings and drives the motors so that the robot turns toward the brighter side and drives straight
-when both sides are balanced
-This report explains how the robot works, lists the parts and circuit needed to build one, provides a
-reference sketch, and then compares the design against existing solutions found online and in the
-literature: beginner Arduino builds ,analogue BEAM photovores, dual-axis solar trackers that use the same sensing ideA, and camera-based light or laser-spot trackers. 
+when both sides are balanced.
   
 INFORMATION SOURCES SEARCHED
 
 Information for this project was gathered primarily from maker/DIY project-sharing platforms (Instructables, Hackster.io, Hackaday.io), electronics tutorial and documentation sites (CircuitDigest, QuartzComponents, ShillehTek, components101), vendor/specification pages for the electronic components involved, and a general reference source (Wikipedia) for the analogue "BEAM robotics" design tradition. These sources were chosen because they document complete builds – including bill of materials, wiring, and working code – rather than only theoretical descriptions, which is important for verifying that a proposed component or mechanism actually works in practice.
 
-EXISTING SOLUTIONS TO THE PROBLEM
-
-Two broad families of existing solutions were identified for building a robot that senses a light source and moves toward it:
-•Analogue / BEAM-style photovores – the older approach, using discrete transistors, comparators, and an energy-storage capacitor directly wired to photodiodes or LDRs, with no microcontroller at all. Motion is a direct, reflexive response to the sensor signal (a "stimulus–response" circuit), which keeps the design extremely simple and low-power but makes the behaviour hard to tune or extend.
-•Microcontroller-based light-following robots – the approach used by nearly all recent DIY builds reviewed here. A microcontroller reads one or more LDR sensors (bare or as LM393-comparator modules), compares their light levels in software, and drives a motor-driver IC that in turn powers two geared DC motors in a differential-drive arrangement, steering the chassis toward the brighter sensor.
-The reviewed builds converge on a common architecture: LDR sensor(s) → microcontroller → motor driver → geared DC motors → wheels/chassis. This recurring pattern across independent projects is a strong signal that it is the practical route for a student-built light chaser bot, and it forms the basis of the component.
-
-DIY PROJECT REFERENCES
-
-At least 15 project pages related to light-following/light-seeking robots and their core components were reviewed. They are listed here and cited in full in the Reference section:
-
-•Instructables: Arduino Light Following Robot With LDR
-
-•Instructables: Light Following Robot Using Arduino (3-LDR version)
-
-•CircuitDigest: Simple Light Following Robot using Arduino UNO
-
-•Instructables: Basic Arduino Robot, Light Seeker! (Photovore)
-
-•Make It @ Your Library: Basic Arduino Robot, Light Seeker!
-
-•Hackster.io: Arduino Light Tracking Robot with LDR
-
-•Hackaday.io: Arduino Light Tracking Robot with LDR
-
-•ShillehTek: Arduino Nano + KY-018, Build a Light-Following Robot
-
-•QuartzComponents: Arduino Based Light Following Robot with LDR Sensor
-
-•components101: L298N Motor Driver Module (component reference)
-
-•Handson Technology: L298N Dual H-Bridge Datasheet
-
-•Wikipedia: BEAM robotics (phototropes / photovores)
-
-•Hackster.io (Jeremy Cook): Miniature Light Tracking BEAM Robot
-
-•Instructables (Jack Spiggle): Light-Tracking BEAM Robot Head
-
-•Digi-Key Maker.io: What are BEAM Bots?
-
-•jpralves.net: Tiny Solar-Powered Light-Seeking BEAM Bot (mini photopopper)
 
 
 COMPONENTS AND SUB COMPONENTS NEEDED
