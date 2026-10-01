@@ -60,18 +60,6 @@ SL NO | Electronics | Mechanical | Working Mechanism Identified |
 </html>
 
 
-DIRECT SOLUTIONS AVAILABLE
-
-Three representative complete builds illustrate the range of direct solutions available:
-
-•Simple Light Following Robot (CircuitDigest) – uses two LDR sensor modules, an Arduino UNO, and an MX1508 motor driver to steer a two-wheeled chassis toward a hand-held flashlight, giving a minimal, low-cost reference build.
-
-•Arduino Light Tracking Robot with LDR (Hackster.io / Hackaday.io) – a DIY-chassis build using an L293D/L298N-class driver and calibratable LDR modules with onboard potentiometers, illustrating a slightly more robust sensor-calibration approach.
-
-•Miniature Light Tracking BEAM Robot (Hackster.io / Instructables, Jack Spiggle) – a solar-powered, microcontroller-free build using discrete transistors, photodiodes, and an energy-storage capacitor, illustrating the alternative analogue "photovore" family.
-
-These differ mainly in whether steering is computed in software (microcontroller-based) or emerges directly from an analogue circuit (BEAM-style), and in the number/placement of light sensors used; the two microcontroller-based builds share the same electronics core (LDR sensor(s) + Arduino + motor driver + geared DC motors).
-
 COST ESTIMATION FOR THE EXISTING SOLUTIONS
 
 Approximate per-unit prices for the core electronic components, drawn from vendor listings found during this search, are summarised below. These are indicative only – actual prices vary by region, supplier, and currency, and should be re-verified against local/online market observations (Section 7) before being used in a final budget.
