@@ -216,64 +216,93 @@ The following questions are used to check the important requirements of the Ligh
 
 ---
 
-## 10. Expected Outcome and Final Requirement
+## 11. Basic Survey
 
-### Expected Outcome
+A basic survey was carried out to understand the expected working conditions, user requirements and practical limitations of the Light Chaser Bot. The survey helps in deciding the basic features, components, size and operating conditions of the prototype.
 
-At the end of the project, the Light Chaser Bot is expected to demonstrate the following:
+| No. | Survey Point | Observation / Requirement |
+|---:|---|---|
+| 1 | Type of system | Small autonomous mobile robot |
+| 2 | Main purpose | Detect and move towards a light source |
+| 3 | Light detection method | LDR-based sensing |
+| 4 | Number of sensors | Two LDR sensors |
+| 5 | Controller | Arduino Uno |
+| 6 | Motor system | DC geared motors with motor driver |
+| 7 | Power source | Rechargeable / suitable battery |
+| 8 | Operating environment | Indoor or controlled environment |
+| 9 | Preferred surface | Smooth and relatively flat surface |
+| 10 | Approximate size | Around 20 × 15 × 10 cm |
+| 11 | Approximate weight | Less than 1 kg |
+| 12 | Expected movement | Forward movement and left/right turning |
+| 13 | Light detection range | Approximately 1–3 m depending on light source |
+| 14 | Assembly requirement | Simple and easy to assemble |
+| 15 | Maintenance | Easy access to sensors, battery and wiring |
+| 16 | Safety | Components and wiring should be properly secured |
+| 17 | Cost consideration | Components should be affordable and easily available |
+| 18 | Main user expectation | Reliable demonstration of autonomous light-following |
 
-- Detect a nearby light source using two LDR sensors.
-- Detect changes in light intensity from different directions.
-- Compare the readings received from the two LDRs.
-- Identify the side receiving more light.
-- Turn towards the brighter side.
-- Move approximately straight when both LDRs receive similar light.
-- Stop or remain idle when the detected light level is very low.
-- Continuously adjust its movement according to changes in the light source.
+## 12. Client Requirements
 
-The project demonstrates how **sensors, a microcontroller and motors** can be combined to create a simple autonomous robotic system.
+The client requirements describe what the user or project evaluator expects from the Light Chaser Bot. These requirements are used as a reference while selecting components and designing the prototype.
 
-### Function–Constraint–Objective Summary
+| No. | Client Requirement | Requirement Type | Priority |
+|---:|---|---|:---:|
+| 1 | The bot should automatically detect a light source. | Functional | High |
+| 2 | The bot should move towards the detected light source. | Functional | High |
+| 3 | The bot should be able to turn according to the direction of light. | Functional | High |
+| 4 | The bot should compare light intensity from two directions. | Functional | High |
+| 5 | The bot should operate without continuous manual control. | Functional | High |
+| 6 | The bot should be compact in size. | Physical | Medium |
+| 7 | The bot should be lightweight and easy to handle. | Physical | Medium |
+| 8 | The bot should use easily available components. | Practical | High |
+| 9 | The bot should be simple to assemble and troubleshoot. | Practical | High |
+| 10 | The bot should operate on a smooth surface. | Environmental | Medium |
+| 11 | The bot should have stable movement. | Performance | High |
+| 12 | The bot should stop or remain idle in very low light. | Safety / Functional | Medium |
+| 13 | The bot should use a suitable battery-powered system. | Power | High |
+| 14 | The wiring and components should be securely mounted. | Safety | High |
+| 15 | The overall design should remain affordable. | Cost | High |
 
-| Category | Main Requirements |
+## 13. Identification of Client Objectives
+
+After studying the basic survey and requirements, the major objectives expected by the client can be identified. These objectives are converted into measurable or observable requirements for the prototype.
+
+| No. | Client Objective | Corresponding Requirement | Verification |
+|---:|---|---|---|
+| 1 | Automatic light detection | Bot should detect light using LDR sensors. | Test with different light sources |
+| 2 | Light direction identification | Bot should compare readings from two LDRs. | Compare left and right sensor readings |
+| 3 | Autonomous movement | Bot should move without continuous manual control. | Run the bot without manual steering |
+| 4 | Correct direction | Bot should turn towards the brighter side. | Place light source on different sides |
+| 5 | Straight movement | Bot should move approximately straight when both LDRs receive similar light. | Place light source in front of the bot |
+| 6 | Controlled stopping | Bot should stop or remain idle when light intensity is very low. | Test in low-light conditions |
+| 7 | Compact design | Bot should fit within the specified approximate dimensions. | Measure the completed prototype |
+| 8 | Lightweight construction | Bot should preferably remain below the specified weight. | Measure total bot weight |
+| 9 | Stable movement | Bot should remain balanced while moving and turning. | Test movement on a smooth surface |
+| 10 | Simple construction | Components should be easy to connect, replace and troubleshoot. | Inspect assembly and wiring |
+| 11 | Reliable operation | Sensors and motors should respond consistently during testing. | Perform repeated test runs |
+| 12 | Affordable design | Components should be selected according to the available project budget. | Compare component costs |
+
+## 14. Requirements Summary
+
+The survey and client analysis can be summarized into the following major requirements:
+
+| Requirement Category | Main Requirement |
 |---|---|
-| **Functions** | Detect light, compare LDR readings, identify the brighter direction, turn towards the light, move forward and control the motors. |
-| **Constraints** | Size, weight, battery voltage, operating surface, motor requirements, stability, component availability and ease of assembly. |
-| **Objective** | To build a compact autonomous robot that detects the direction of a light source and moves towards it. |
+| **Function** | Detect light and move towards it automatically |
+| **Sensing** | Use two LDR sensors to compare light intensity |
+| **Control** | Use Arduino Uno for processing and decision making |
+| **Movement** | Use DC geared motors for forward and turning movement |
+| **Motor Control** | Use a suitable motor driver |
+| **Power** | Use a suitable battery-powered system |
+| **Size** | Keep the bot compact, approximately 20 × 15 × 10 cm |
+| **Weight** | Preferably keep the total weight below 1 kg |
+| **Environment** | Operate mainly on a smooth and relatively flat surface |
+| **Safety** | Secure wiring and properly mounted components |
+| **Cost** | Use affordable and easily available components |
+| **Usability** | Keep the design simple to assemble and troubleshoot |
+| **Performance** | Bot should respond correctly to changes in light direction |
+| **Autonomy** | Bot should operate without continuous manual control |
 
-### Final Requirement Statement
+### Overall Client Objective
 
-The Light Chaser Bot should be a **compact, lightweight and autonomous system** capable of sensing light using two LDRs and responding to the difference in light intensity.
-
-The system should use the sensor readings to decide the direction of movement and control the DC geared motors through the motor driver.
-
-The final prototype should be simple to assemble, stable during movement and capable of demonstrating the basic working concept of an autonomous light-following robot.
-
-### Overall Project Requirement
-
-**Sense → Compare → Decide → Move**
-
-The complete system should follow this basic cycle continuously so that the bot can respond to the position of the light source.
-
-## 11. Conclusion
-
-The Light Chaser Bot combines light sensing, Arduino-based decision making and motor control to achieve autonomous movement towards a light source.
-
-| Aspect | Conclusion |
-|---|---|
-| **Problem Addressed** | Developed a simple robotic system that can detect and move towards a light source. |
-| **Sensing** | Two LDRs are used to detect and compare light intensity from different directions. |
-| **Processing** | Arduino Uno processes the LDR readings and determines the required movement. |
-| **Decision Making** | The bot compares the left and right LDR readings to decide whether to move straight, turn left or turn right. |
-| **Motor Control** | A motor driver controls the DC geared motors according to the commands received from Arduino. |
-| **Movement** | The bot moves towards the side receiving greater light and moves approximately straight when both readings are similar. |
-| **Power** | A battery provides the required electrical power for the system. |
-| **Design** | The bot is designed to be compact, lightweight, stable and easy to assemble. |
-| **Expected Result** | The prototype should be able to detect a light source and automatically adjust its direction towards it. |
-| **Overall Outcome** | The project demonstrates the basic integration of sensors, microcontroller programming, motor control and mechanical movement in an autonomous robot. |
-
-### Final Conclusion
-
-The Light Chaser Bot provides a simple example of how a robot can **sense its environment, process information and take an appropriate action without continuous human control**. The project brings together basic concepts of electronics, programming and mechanical systems in a practical application.
-
-**Sense → Process → Decide → Move**
+> **To develop a compact, affordable and easy-to-use autonomous Light Chaser Bot that can detect the direction of a light source, make a basic movement decision and move towards the brighter side without continuous manual control.**
