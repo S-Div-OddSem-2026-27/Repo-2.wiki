@@ -77,6 +77,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 
 SL NO | Electronics | Mechanical | Working Mechanism Identified | 
+
 -- | -- | -- | -- | --
 
 1 | Arduino UNO | — | Reads sensor values, processes the light-direction   decision and sends motor-control signals. | 
