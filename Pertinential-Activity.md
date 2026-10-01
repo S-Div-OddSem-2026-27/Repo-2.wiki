@@ -76,7 +76,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <div style='direction:ltr'>
 
 
-SL NO | Electronics | Mechanical | Working Mechanism Identified | Links
+SL NO | Electronics | Mechanical | Working Mechanism Identified | 
 -- | -- | -- | -- | --
 1 | Arduino UNO | — | Reads sensor values, processes the light-direction   decision and sends motor-control signals. | 
 2 | LDR Sensors ×2 | — | Detects light intensity on the left and right sides   for comparison. |
