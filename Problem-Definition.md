@@ -254,3 +254,26 @@ The final prototype should be simple to assemble, stable during movement and cap
 **Sense → Compare → Decide → Move**
 
 The complete system should follow this basic cycle continuously so that the bot can respond to the position of the light source.
+
+## 11. Conclusion
+
+The Light Chaser Bot combines light sensing, Arduino-based decision making and motor control to achieve autonomous movement towards a light source.
+
+| Aspect | Conclusion |
+|---|---|
+| **Problem Addressed** | Developed a simple robotic system that can detect and move towards a light source. |
+| **Sensing** | Two LDRs are used to detect and compare light intensity from different directions. |
+| **Processing** | Arduino Uno processes the LDR readings and determines the required movement. |
+| **Decision Making** | The bot compares the left and right LDR readings to decide whether to move straight, turn left or turn right. |
+| **Motor Control** | A motor driver controls the DC geared motors according to the commands received from Arduino. |
+| **Movement** | The bot moves towards the side receiving greater light and moves approximately straight when both readings are similar. |
+| **Power** | A battery provides the required electrical power for the system. |
+| **Design** | The bot is designed to be compact, lightweight, stable and easy to assemble. |
+| **Expected Result** | The prototype should be able to detect a light source and automatically adjust its direction towards it. |
+| **Overall Outcome** | The project demonstrates the basic integration of sensors, microcontroller programming, motor control and mechanical movement in an autonomous robot. |
+
+### Final Conclusion
+
+The Light Chaser Bot provides a simple example of how a robot can **sense its environment, process information and take an appropriate action without continuous human control**. The project brings together basic concepts of electronics, programming and mechanical systems in a practical application.
+
+**Sense → Process → Decide → Move**
