@@ -2,7 +2,7 @@
 
    * [[Team Information]]
 
-   * [[00ED Worksheet]]
+   * [[00 ED Worksheet]]
 
    * [[Problem Definition]]
 
