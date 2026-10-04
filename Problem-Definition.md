@@ -100,72 +100,70 @@ This system allows the bot to detect, process and respond to the light source wi
 
 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style  | Questions | Answers | Objective | Function | Constraint
+ Question–Answer and Requirement Check
 
--- | -- | -- | -- | -- | --
+The following questions are used to check the important requirements of the Light Chaser Bot. Each question is classified as a **Function, Constraint or Objective** depending on what it represents.
 
-1 | What is the main aim of the light chaser bot? | To move towards a light source | Yes |   |  
+| No. | Question | Answer | Function | Constraint | Objective |
 
-2 | Which sensor is used to detect light? | LDR (Light dependent Resistor) |   | Yes |  
+|---:|---|---|:---:|:---:|:---:|
 
-3 | How many LDRs can be used in a simple bot? | Two LDRs can be used |   | Yes |  
+| 1 | What is the main aim of the Light Chaser Bot? | To move towards a light source. | No | No | Yes |
 
-4 | What does the bot detect? | It detects the intensity and direction of the light |   | Yes |  
+| 2 | Which sensor is used to detect light? | LDR (Light Dependent Resistor). | Yes | No | No |
 
-5 | Should the bot be easy to assemble? | Yes,It should have a simple design |   |   | Yes
+| 3 | How many LDRs can be used in a simple bot? | Two LDRs can be used. | Yes | No | No |
 
-6 | Why should the bot be of small size? | The bot should be compact and easy to handle |   |   | Yes
+| 4 | What does the bot detect? | The intensity and direction of light. | Yes | No | No |
 
-7 | What provides power to the bot? | A battery |   | Yes |  
+| 5 | Should the bot be easy to assemble? | Yes, it should have a simple and practical design. | No | Yes | No |
 
-8 | What is the role of Arduino? | It processes the LDR readings and controls the motors |   | Yes |
-  
-9 | What type of surface should the bot perferably operate on? | A flat and smooth surface |   | Yes |
+| 6 | Why should the bot be small in size? | To keep it compact and easy to handle. | No | Yes | No |
 
-10 | What is the main purpose of the control system? | To guide the bot towards the light source |  | Yes |   
+| 7 | What provides power to the bot? | A battery. | No | Yes | No |
 
-11 | What type of motors are used? | DC geared motors |   | Yes |  
+| 8 | What is the role of Arduino? | It processes the LDR readings and controls the motors. | Yes | No | No |
 
-12 | What controls the motors? | Motor driver |   | Yes |  
+| 9 | What type of surface should the bot preferably operate on? | A smooth and relatively flat surface. | No | Yes | No |
 
-13 | What should be the approximate bot size? | 20 × 15 × 10 cm |   |   | Yes|
+| 10 | What is the main purpose of the control system? | To guide the bot towards the light source. | Yes | No | Yes |
 
-14 | What should be the maximum weight? | Less than 1 kg |   |   | Yes|
+| 11 | What type of motors are used? | DC geared motors. | Yes | No | No |
 
-15 | What should be the bot speed? | 0.1–0.2 m/s |   |   | Yes|
+| 12 | What controls the motors? | A motor driver controlled by Arduino. | Yes | No | No |
 
-16 | What battery voltage can be used? | 7.4 V |   |   | Yes|
+| 13 | What should be the approximate bot size? | Around 20 × 15 × 10 cm. | No | Yes | No |
 
-17 | What type of surface should the bot operate on? | Smooth and flat surface |   |   | Yes|
+| 14 | What should be the maximum weight? | Preferably less than 1 kg. | No | Yes | No |
 
-18 | What is the approximate light detection distance? | 1–3 m |   |   | Yes|
+| 15 | What should be the approximate bot speed? | Around 0.1–0.2 m/s. | No | Yes | No |
 
-19 | What should the bot do in low/no light? | Stop or remain idle |   | Yes |  
+| 16 | What battery voltage can be used? | Approximately 7.4 V. | No | Yes | No |
 
-20 | What happens when one LDR receives more light? | Bot turns towards the brighter side |   | Yes |  
+| 17 | What type of surface should the bot operate on? | Smooth and flat surface. | No | Yes | No |
 
-21 | What is the purpose of using two LDRs? | To compare light intensity from both sides |   | Yes |  
+| 18 | What is the approximate light detection distance? | Around 1–3 m, depending on the light source. | Yes | Yes | No |
 
-22 | What happens when both LDRs receive equal light? | The bot moves straight or remains stable |   | Yes |  
+| 19 | What should the bot do in low or no light? | Stop or remain idle. | Yes | No | No |
 
-23 | How does the bot decide which direction to turn? | It compares the two LDR readings |   | Yes |  
+| 20 | What happens when one LDR receives more light? | The bot turns towards the brighter side. | Yes | No | Yes |
 
-24 | What is the working principle of an LDR? | Its resistance changes with light intensity | Yes |   |  
+| 21 | What is the purpose of using two LDRs? | To compare light intensity from both sides. | Yes | No | No |
 
-25 | What type of controller can be used? | Arduino Uno |   | Yes |  
+| 22 | What happens when both LDRs receive approximately equal light? | The bot moves approximately straight. | Yes | No | Yes |
 
-26 | Why is a motor driver required? | To provide sufficient current to the motors |   | Yes |  
+| 23 | How does the bot decide which direction to turn? | It compares the readings of the two LDRs. | Yes | No | No |
 
-27 | How many wheels can the bot have? | Two driven wheels and one support wheel |   | Yes |  
+| 24 | What is the working principle of an LDR? | Its resistance changes according to the amount of light falling on it. | Yes | No | No |
 
-28 | What is used to support the bot? | A lightweight chassis |   | Yes |  
+| 25 | What type of controller can be used? | Arduino Uno. | Yes | No | No |
 
-29 | What material can be used for the chassis? | Acrylic sheet or lightweight plastic |   | Yes |  
+| 26 | Why is a motor driver required? | To control the motors and provide the required current. | Yes | Yes | No |
 
-30 | What is the approximate chassis size? | About 20 × 15 cm |   |   | Yes
+| 27 | How many wheels can the bot have? | Two driven wheels and one support wheel. | No | Yes | No |
 
-<!--EndFragment-->
-</body>
-</html>
+| 28 | What is used to support the bot? | A lightweight chassis. | No | Yes | No |
+
+| 29 | What material can be used for the chassis? | Acrylic sheet or lightweight plastic. | No | Yes | No |
+
+| 30 | What is the approximate chassis size? | About 20 × 15 cm. | No | Yes | No |
