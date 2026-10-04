@@ -1,11 +1,30 @@
 PUGH CHART
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/37507234-2b9f-415b-86a3-f46c1fab9ac8" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/b85cff5c-297a-44f7-81ab-7fac0af692dc" />
 
 
 JUSTIFICATION FOR SCORE GIVEN
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/a4e42a19-93d9-4088-b753-77b49e4201fb" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/d9cfd364-96fc-4b41-b787-3036269e12ce" />
+
+
+SELECTED DESIGN 
+
+<img width="1200" height="1600" alt="WhatsApp Image 2026-10-05 at 12 42 14 AM" src="https://github.com/user-attachments/assets/042e14cf-06fa-422f-a13f-18e039030343" />
+
+PRODUCT ARCHITECTURE
+
+Functional Clustering
+
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/567965ba-35d3-4775-ad52-b0e3fa7984ac" />
+
+Interaction Between Subsystems
+
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/66d3bac9-3fbb-491d-812f-636dbab84992" />
+ubsystems
+
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/e20e8742-ca41-4ca8-bc6f-d50079875e0b" />
+
 
 
 
