@@ -5,3 +5,8 @@ PUGH CHART
 
 JUSTIFICATION FOR SCORE GIVEN
 
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/a4e42a19-93d9-4088-b753-77b49e4201fb" />
+
+
+
+
