@@ -102,38 +102,68 @@ This system allows the bot to detect, process and respond to the light source wi
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-  | Questions | Answers | Objective | Function | Constraint
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style  | Questions | Answers | Objective | Function | Constraint
+
 -- | -- | -- | -- | -- | --
+
 1 | What is the main aim of the light chaser bot? | To move towards a light source | Yes |   |  
+
 2 | Which sensor is used to detect light? | LDR (Light dependent Resistor) |   | Yes |  
+
 3 | How many LDRs can be used in a simple bot? | Two LDRs can be used |   | Yes |  
+
 4 | What does the bot detect? | It detects the intensity and direction of the light |   | Yes |  
+
 5 | Should the bot be easy to assemble? | Yes,It should have a simple design |   |   | Yes
+
 6 | Why should the bot be of small size? | The bot should be compact and easy to handle |   |   | Yes
+
 7 | What provides power to the bot? | A battery |   | Yes |  
-8 | What is the role of Arduino? | It processes the LDR readings and controls the motors |   | Yes |  
-9 | What type of surface should the bot perferably operate on? | A flat and smooth surface |   |   | Yes
-10 | What is the main purpose of the control system? | To guide the bot towards the light source | Yes |   |  
+
+8 | What is the role of Arduino? | It processes the LDR readings and controls the motors |   | Yes |
+  
+9 | What type of surface should the bot perferably operate on? | A flat and smooth surface |   | Yes |
+
+10 | What is the main purpose of the control system? | To guide the bot towards the light source |  | Yes |   
+
 11 | What type of motors are used? | DC geared motors |   | Yes |  
+
 12 | What controls the motors? | Motor driver |   | Yes |  
-13 | What should be the approximate bot size? | 20 × 15 × 10 cm |   |   | Yes
-14 | What should be the maximum weight? | Less than 1 kg |   |   | Yes
-15 | What should be the bot speed? | 0.1–0.2 m/s |   |   | Yes
-16 | What battery voltage can be used? | 7.4 V |   |   | Yes
-17 | What type of surface should the bot operate on? | Smooth and flat surface |   |   | Yes
-18 | What is the approximate light detection distance? | 1–3 m |   |   | Yes
+
+13 | What should be the approximate bot size? | 20 × 15 × 10 cm |   |   | Yes|
+
+14 | What should be the maximum weight? | Less than 1 kg |   |   | Yes|
+
+15 | What should be the bot speed? | 0.1–0.2 m/s |   |   | Yes|
+
+16 | What battery voltage can be used? | 7.4 V |   |   | Yes|
+
+17 | What type of surface should the bot operate on? | Smooth and flat surface |   |   | Yes|
+
+18 | What is the approximate light detection distance? | 1–3 m |   |   | Yes|
+
 19 | What should the bot do in low/no light? | Stop or remain idle |   | Yes |  
+
 20 | What happens when one LDR receives more light? | Bot turns towards the brighter side |   | Yes |  
+
 21 | What is the purpose of using two LDRs? | To compare light intensity from both sides |   | Yes |  
+
 22 | What happens when both LDRs receive equal light? | The bot moves straight or remains stable |   | Yes |  
+
 23 | How does the bot decide which direction to turn? | It compares the two LDR readings |   | Yes |  
+
 24 | What is the working principle of an LDR? | Its resistance changes with light intensity | Yes |   |  
+
 25 | What type of controller can be used? | Arduino Uno |   | Yes |  
+
 26 | Why is a motor driver required? | To provide sufficient current to the motors |   | Yes |  
+
 27 | How many wheels can the bot have? | Two driven wheels and one support wheel |   | Yes |  
+
 28 | What is used to support the bot? | A lightweight chassis |   | Yes |  
+
 29 | What material can be used for the chassis? | Acrylic sheet or lightweight plastic |   | Yes |  
+
 30 | What is the approximate chassis size? | About 20 × 15 cm |   |   | Yes
 
 <!--EndFragment-->
