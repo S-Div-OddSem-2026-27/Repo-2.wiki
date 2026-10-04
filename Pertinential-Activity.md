@@ -10,9 +10,9 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
-href="file:///C:/Users/ASUS/AppData/Local/Packages/oice_16_974fa576_32c1d314_36fc/AC/Temp/msohtmlclip1/01/clip.htm">
+href="file:///C:/Users/ASUS/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
-href="file:///C:/Users/ASUS/AppData/Local/Packages/oice_16_974fa576_32c1d314_36fc/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+href="file:///C:/Users/ASUS/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -79,12 +79,18 @@ td
 	vertical-align:top;
 	border:.5pt solid #CBD2D9;
 	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link=blue vlink=purple>
+
 
 Part | Qty | Mechanisms
 
 -- | -- | --
 
-Arduino Uno / Nano | 1 | Reads   sensors, runs the control logic
+ESP32 | 1 | Reads   sensors, runs the control logic
 
 LDR (photoresistor) or LM393 LDR module | 2 | Light   sensing; modules add a comparator and digital output [17]
 
@@ -101,15 +107,106 @@ Battery pack (6-9 V) | 1 | Motor   and board power
 Jumper wires, breadboard | - | Connections
 
 
+REFERENCE LINKS 
 
-</body>
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
 
-</html>
+<head>
 
-REFERENCE LINKS
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/ASUS/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/ASUS/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:1.0in .75in 1.0in .75in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{color:windowtext;
+	font-size:10.0pt;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	border:.5pt solid #CBD2D9;
+	white-space:normal;}
+.xl66
+	{color:windowtext;
+	font-size:10.0pt;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:top;
+	border:.5pt solid #CBD2D9;
+	white-space:normal;}
+.xl67
+	{color:windowtext;
+	font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:.5pt solid #CBD2D9;
+	background:#E4F1F7;
+	mso-pattern:black none;}
+.xl68
+	{color:#0563C1;
+	font-size:10.0pt;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:top;
+	border:.5pt solid #CBD2D9;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link=blue vlink=purple>
+
 
 Title /   Source | No. | Link
-
 -- | -- | --
 Arduino Light Following Robot With LDR. Instructables. | [1] | https://www.instructables.com/Arduino-Light-Following-Robot-With-LDR/
 Light Following Robot Using Arduino. Instructables. | [2] | https://www.instructables.com/Light-Following-Robot-Using-Arduino/
@@ -128,7 +225,6 @@ Light-Tracking BEAM Robot Head. Instructables. | [14] | https://www.instructable
 What are BEAM Bots?. Digi-Key Maker.io. | [15] | https://www.digikey.com/en/maker/blogs/2019/what-are-beam-bots
 Tiny Solar-Powered Light-Seeking BEAM Bot (mini photopopper).   jpralves.net. | [16] | https://jpralves.net/post/2021/09/30/tiny-solar-powered-light-seeking-beam-bot-mini-photopopper.html
 LDR Light Sensor Module (LM393) - vendor/specification listings.   Probots / Robu / Zbotic. | [17] | https://probots.co.in/ldr-sensor-module.html
-  |   |  
 
 
 
@@ -136,3 +232,8 @@ LDR Light Sensor Module (LM393) - vendor/specification listings.   Probots / Rob
 
 </html>
 
+
+
+</body>
+
+</html>
