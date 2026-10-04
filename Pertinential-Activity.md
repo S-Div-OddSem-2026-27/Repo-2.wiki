@@ -72,21 +72,37 @@ td
 
 
 https://www.instructables.com/Arduino-Light-Following-Robot-With-LDR/ |  
-https://www.instructables.com/Light-Following-Robot-Using-Arduino/ |  
+
+https://www.instructables.com/Light-Following-Robot-Using-Arduino/ | 
+ 
 https://circuitdigest.com/microcontroller-projects/light-following-robot |  
-https://www.instructables.com/First-Arduino-Robot-Light-Seeker/ |  
+
+https://www.instructables.com/First-Arduino-Robot-Light-Seeker/ | 
+ 
 https://makeitatyourlibrary.org/technology/basic-arduino-robot-light-seeker |  
-https://www.hackster.io/marketingmanagerofdattabanur/arduino-light-tracking-robot-with-ldr-d19ed7 |  
+
+https://www.hackster.io/marketingmanagerofdattabanur/arduino-light-tracking-robot-with-ldr-d19ed7 | 
+ 
 https://hackaday.io/project/179335-arduino-light-tracking-robot-with-ldr |  
+
 https://shillehtek.com/blogs/news/arduino-nano-ky-018-light-following-robot |  
+
 https://quartzcomponents.com/blogs/electronics-projects/light-chasing-robot |  
+
 https://components101.com/modules/l293n-motor-driver-module |  
+
 https://ece4873y202008.ece.gatech.edu/sd20f27/L298N-Datasheet.pdf |  
+
 https://en.wikipedia.org/wiki/BEAM_robotics |  
+
 https://www.hackster.io/news/miniature-light-tracking-beam-robot-6020b229a453 |  
+
 https://www.instructables.com/Light-Tracking-BEAM-Robot-Head/ |  
+
 https://www.digikey.com/en/maker/blogs/2019/what-are-beam-bots |  
+
 https://jpralves.net/post/2021/09/30/tiny-solar-powered-light-seeking-beam-bot-mini-photopopper.html |  
+
 https://probots.co.in/ldr-sensor-module.html |  
 
 
