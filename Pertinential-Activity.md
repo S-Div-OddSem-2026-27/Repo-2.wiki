@@ -72,7 +72,6 @@ td
 
 
 https://www.instructables.com/Arduino-Light-Following-Robot-With-LDR/ |  
--- | --
 https://www.instructables.com/Light-Following-Robot-Using-Arduino/ |  
 https://circuitdigest.com/microcontroller-projects/light-following-robot |  
 https://www.instructables.com/First-Arduino-Robot-Light-Seeker/ |  
