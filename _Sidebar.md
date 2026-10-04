@@ -4,4 +4,4 @@
    * [[Problem Definition]]
    * [[Pertinential Activity]]
    * [[Concept Generation]]
-   * [[Concept Evaluation]]
+   * [[Concept Evaluation and Product Architecture]]
