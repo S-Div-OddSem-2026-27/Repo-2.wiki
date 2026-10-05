@@ -6,7 +6,7 @@
 
    * [[Problem Definition]]
 
-   * [[Pertinential Activity]]
+   * [[Pertinent Information]]
 
    * [[Concept Generation]]
 
