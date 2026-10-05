@@ -10,10 +10,11 @@ MORPHOLOGICAL CHART
 
 CONCEPT DESIGN
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/10578682-1137-4c29-b2cb-6609b5c6196b" />
+
 
 
 FUNCTION TREE
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/09d9f1c0-8fc2-4188-841b-7129e41b41af" />
+<img width="678" height="274" alt="function tree" src="https://github.com/user-attachments/assets/18b3823b-6adf-4ed3-af0d-18dc66dce5a4" />
+
 
