@@ -3,10 +3,9 @@ PUGH CHART
 <img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/75a814f1-997b-4567-8560-8e2d058dbce6" />
 
 
-
 JUSTIFICATION FOR SCORE GIVEN
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/70f5e506-717b-4c8c-89f2-b0ead127385e" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/ba6ec030-f9f3-4650-aeb7-8cda4a09cdbf" />
 
 
 SELECTED DESIGN 
@@ -17,14 +16,15 @@ PRODUCT ARCHITECTURE
 
 Functional Clustering
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/567965ba-35d3-4775-ad52-b0e3fa7984ac" />
+
 
 Interaction Between Subsystems
 
 <img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/66d3bac9-3fbb-491d-812f-636dbab84992" />
 ubsystems
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/e20e8742-ca41-4ca8-bc6f-d50079875e0b" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/3db6173a-6215-4b0f-ba5c-c073a025f2c3" />
+
 
 
 
