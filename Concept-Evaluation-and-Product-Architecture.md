@@ -16,6 +16,7 @@ PRODUCT ARCHITECTURE
 
 Functional Clustering
 
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/ac73b20f-32cb-4266-b4c5-8cf946174498" />
 
 
 Interaction Between Subsystems
