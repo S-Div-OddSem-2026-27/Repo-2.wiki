@@ -1,104 +1,28 @@
-# PROBLEM DEFINITION
+1. Objective
 
-## 1. Objective
+The main objective of the project is to design and develop a simple, compact, low-cost, and autonomous Light Chaser Bot that can detect and follow a light source. The bot should provide reliable light detection, proper directional movement, easy assembly, safe operation, and stable performance while remaining within the specified size and budget.
 
-The main objective of the project is to design and develop a simple, compact, and low-cost autonomous **Light Chaser Bot** that can detect and follow a light source.
+2. Constraints
 
-The project aims to demonstrate the practical application of **LDR sensors, Arduino-based control, and DC geared motors** in an autonomous robotic system.
+The Light Chaser Bot should have an approximate size of 1 ft × 1 ft × 1 ft and should operate on a smooth and flat surface. The estimated budget should not exceed ₹1,600. The bot should be suitable for indoor demonstration and should be capable of detecting a suitable light source from approximately 1–3 m.
 
-It also aims to achieve:
+3. Functions
 
-- Reliable light detection
-- Appropriate directional movement
-- Low power consumption
-- Easy assembly
-- Safe operation
-- Compact design
-- Low-cost implementation
+The bot should detect a light source and identify its direction. It should move towards the side where it detects more light. When the light source is approximately in front of the bot, it should move forward towards it. When sufficient light is not detected, the bot should stop or remain stationary. The bot should also respond to changes in the direction of the light source and adjust its movement accordingly.
 
-The overall design should remain within the specified **size, weight, performance and budget constraints**.
+4. Problem Definition
 
----
+The problem is to design and develop a compact, low-cost, autonomous Light Chaser Bot that can detect a light source and automatically move towards it. The bot should be easy to assemble, safe to operate, stable during movement, and suitable for indoor demonstration and educational purposes. The design should satisfy the specified requirements related to size, operating surface, light detection distance, and budget.
 
-## 2. Constraints
+5. System Overview
 
-The Light Chaser Bot should satisfy the following constraints:
+The Light Chaser Bot works by detecting light from different directions and deciding which direction to move. The sensing system provides information about the light, the ESP32 processes this information and decides the required movement, and the movement system drives the bot in the selected direction.
 
-| Parameter | Requirement |
-|---|---|
-| **Approximate Size** | 0.6 × 0.5 × 0.3 ft |
-| **Maximum Weight** | Less than 1 kg |
-| **Operating Speed** | Approximately 0.1–0.2 m/s |
-| **Battery** | 7.4 V rechargeable battery |
-| **Light Sensors** | LDR sensors |
-| **Operating Surface** | Smooth and flat surface |
-| **Estimated Budget** | Not more than ₹1,600 |
-| **Light Detection Distance** | Approximately 1–3 m |
-| **Operating Environment** | Suitable for indoor demonstration |
+The basic working sequence is:
 
-The dimensions, weight, speed, power supply, operating surface, cost and light detection range should be considered while designing and building the prototype.
+Light Source → Light Detection → ESP32 → Movement Control → Bot Movement
 
----
-
-## 3. Functions
-
-The Light Chaser Bot should perform the following functions:
-
-| No. | Function |
-|---:|---|
-| 1 | Detect light using two LDR sensors. |
-| 2 | Measure the light intensity detected from the left and right sides. |
-| 3 | Continuously compare the readings of the left and right LDR sensors. |
-| 4 | Identify the side receiving greater light intensity. |
-| 5 | Turn towards the brighter side. |
-| 6 | Move forward when the light source is approximately ahead. |
-| 7 | Stop or remain stationary when sufficient light is not detected. |
-| 8 | Process the LDR readings using an Arduino microcontroller. |
-| 9 | Control the DC geared motors through a motor driver. |
-| 10 | Respond to changes in the direction of the light source. |
-
-### Main Components Used
-
-| Component | Function |
-|---|---|
-| **Two LDR Sensors** | Detect and compare light intensity |
-| **Arduino Microcontroller** | Processes sensor readings and makes movement decisions |
-| **Motor Driver** | Controls the DC geared motors |
-| **DC Geared Motors** | Provide movement and directional control |
-| **7.4 V Rechargeable Battery** | Supplies power to the system |
-
----
-
-## 4. Problem Definition
-
-Design and develop a compact, low-cost **Light Chaser Bot** that uses two LDR sensors to detect the direction and intensity of a light source and automatically moves towards the brighter light.
-
-An **Arduino microcontroller** processes the sensor readings and controls the **DC geared motors** through a motor driver.
-
-The bot should be lightweight, safe, easy to assemble, and suitable for **indoor demonstration and educational purposes**.
-
-The proposed design should satisfy the specified constraints related to **size, weight, speed, power supply, operating surface, light detection distance and budget**, while providing reliable directional movement towards the light source.
-
----
-
-## 5. System Overview
-
-The Light Chaser Bot follows a simple sensing and control process:
-
-**Light Source → LDR Sensors → Arduino → Motor Driver → DC Geared Motors → Bot Movement**
-
-The two LDR sensors detect the light intensity from different directions. The Arduino compares their readings and determines the direction in which the bot should move.
-
-| Sensor Condition | Expected Response |
-|---|---|
-| Left LDR detects more light | Turn towards the left |
-| Right LDR detects more light | Turn towards the right |
-| Both LDRs detect approximately equal light | Move forward |
-| Sufficient light is not detected | Stop or remain stationary |
-
-This system allows the bot to detect, process and respond to the light source without continuous manual control.
-
-
+When more light is detected on the left side, the bot turns towards the left. When more light is detected on the right side, the bot turns towards the right. When the light is approximately in front of the bot, it moves forward. When sufficient light is not detected, the bot stops or remains stationary.
 
  Question–Answer and Requirement Check
 
