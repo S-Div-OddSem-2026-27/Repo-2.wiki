@@ -6,7 +6,7 @@ PUGH CHART
 
 JUSTIFICATION FOR SCORE GIVEN
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/d5366f66-8602-4d33-bd45-61fb68cc5da1" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/70f5e506-717b-4c8c-89f2-b0ead127385e" />
 
 
 SELECTED DESIGN 
