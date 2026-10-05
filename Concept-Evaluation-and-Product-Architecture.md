@@ -1,11 +1,12 @@
 PUGH CHART
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/b85cff5c-297a-44f7-81ab-7fac0af692dc" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/75a814f1-997b-4567-8560-8e2d058dbce6" />
+
 
 
 JUSTIFICATION FOR SCORE GIVEN
 
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/d9cfd364-96fc-4b41-b787-3036269e12ce" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/d5366f66-8602-4d33-bd45-61fb68cc5da1" />
 
 
 SELECTED DESIGN 
