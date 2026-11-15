@@ -101,3 +101,15 @@ FINAL ASSEMBLY
 FLOWCHART
 
 
+
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/1caf8377-73fd-456b-9101-d3f943f7a9fb" />
+
+
+
+
+CIRCUIT DIAGRAM
+
+
+
+
+
