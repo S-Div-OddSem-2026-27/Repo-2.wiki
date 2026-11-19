@@ -4,7 +4,7 @@ The main objective of the project is to design and develop a simple, compact, lo
 
 2. Constraints
 
-The Light Chaser Bot should have an approximate size of 1 ft × 1 ft × 1 ft and should operate on a smooth and flat surface. The estimated budget should not exceed ₹1,600. The bot should be suitable for indoor demonstration and should be capable of detecting a suitable light source from approximately 1–3 m.
+The Light Chaser Bot should have an approximate size of 1 ft × 1 ft × 0.5 ft and should operate on a smooth and flat surface. The estimated budget should not exceed ₹1,600. The bot should be suitable for indoor demonstration and should be capable of detecting a suitable light source from approximately 1–3 m.
 
 3. Functions
 
