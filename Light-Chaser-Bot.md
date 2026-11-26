@@ -4,16 +4,14 @@ MAIN CHASSIS  (Swati Jadhav)
 <img width="959" height="467" alt="image" src="https://github.com/user-attachments/assets/fb2fb0b5-f579-4333-841c-12a6c2a53351" />
 
 
-<img width="957" height="467" alt="image" src="https://github.com/user-attachments/assets/4aa81658-14fc-483a-8b05-58ed02354cf9" />
-
-
 <img width="959" height="495" alt="image" src="https://github.com/user-attachments/assets/7487205e-144b-419f-a36f-b5ee62abf0ed" />
 
 
 DC MOTOR
 
 
-<img width="958" height="495" alt="image" src="https://github.com/user-attachments/assets/f32b5109-cd90-4501-8a09-aa7760aa0fbe" />
+<img width="958" height="468" alt="image" src="https://github.com/user-attachments/assets/8e54a1bf-e476-4935-9a7b-794c7e34a48d" />
+
 
 
 WHEELS (B Mridul)
