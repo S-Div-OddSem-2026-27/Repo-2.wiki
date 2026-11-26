@@ -47,6 +47,14 @@ ELECTRONIC ENCLOSURE (Preetam Aihole)
 <img width="958" height="468" alt="image" src="https://github.com/user-attachments/assets/7a0436ce-11a2-4d6e-acff-1a8a04088269" />
 
 
+<img width="954" height="467" alt="image" src="https://github.com/user-attachments/assets/64844e92-fa97-4ba5-80ba-cc397893abf3" />
+
+
+<img width="958" height="466" alt="image" src="https://github.com/user-attachments/assets/64efca9e-c30d-482d-b92f-54e6fc566532" />
+
+
+<img width="957" height="463" alt="Screenshot 2026-11-26 144533" src="https://github.com/user-attachments/assets/c078cac4-7161-4f3f-816e-6f9ea3c56a12" />
+
 
 FINAL ASSEMBLY
 
