@@ -10,7 +10,8 @@ JUSTIFICATION FOR SCORE GIVEN
 
 SELECTED DESIGN 
 
-<img width="1200" height="1600" alt="WhatsApp Image 2026-10-05 at 12 42 14 AM" src="https://github.com/user-attachments/assets/042e14cf-06fa-422f-a13f-18e039030343" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/79187beb-9d52-4873-b39c-8c73cc1897a1" />
+
 
 PRODUCT ARCHITECTURE
 
