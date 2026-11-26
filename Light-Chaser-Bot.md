@@ -1,9 +1,10 @@
 MAIN CHASSIS
 
 
-<img width="958" height="496" alt="image" src="https://github.com/user-attachments/assets/ae8a519f-267f-401e-a293-b6e0240a643b" />
+<img width="959" height="467" alt="image" src="https://github.com/user-attachments/assets/fb2fb0b5-f579-4333-841c-12a6c2a53351" />
 
 
+<img width="957" height="467" alt="image" src="https://github.com/user-attachments/assets/4aa81658-14fc-483a-8b05-58ed02354cf9" />
 
 
 <img width="959" height="498" alt="image" src="https://github.com/user-attachments/assets/aa3b9bc0-a406-4ac9-8e83-e85ed49cc702" />
