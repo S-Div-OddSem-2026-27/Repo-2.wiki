@@ -46,7 +46,7 @@ The following questions are used to check the important requirements of the Ligh
 
 | 7 | What provides power to the bot? | A battery. | No | Yes | No |
 
-| 8 | What is the role of Arduino? | It processes the LDR readings and controls the motors. | Yes | No | No |
+| 8 | What is the role of ESP32? | It processes the LDR readings and controls the motors. | Yes | No | No |
 
 | 9 | What type of surface should the bot preferably operate on? | A smooth and relatively flat surface. | No | Yes | No |
 
